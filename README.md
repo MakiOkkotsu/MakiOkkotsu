@@ -10,6 +10,6 @@ I love video games, reading, and solving complex puzzles/problems.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,py,discord,github,html,linux,mongodb,mysql,pug,ubuntu,windows,rust" />
+    <img src="https://skillicons.dev/icons?i=git,py,discord,github,html,linux,vscode,mongodb,mysql,pug,ubuntu,windows,rust" />
   </a>
 </p>
